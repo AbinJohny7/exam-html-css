@@ -1,0 +1,15 @@
+.button{
+    background-color: rgb(237, 75, 6);
+    
+}
+.text{
+    margin-top: 270px;
+}
+
+        body {
+          background-image: url('./assets/beverage-black-business-chair-thumb.jpg');
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: center;
+          background-attachment: fixed;
+        }
